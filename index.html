@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Optimizer | Free Professional Prompt Generator</title>
+    <meta name="description" content="Improve your AI results with our free Prompt Optimizer. Best guides for ChatGPT, Midjourney, and Claude.">
+
+  <meta name="google-site-verification" content="ii-nvh7AFrpzrRhWpaOZYPqCEUAE5EUE9b8We-qtaMs" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .article-card:hover { transform: translateY(-5px); transition: 0.3s; }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-900">
+
+    <nav class="bg-white shadow-md py-4 px-6 sticky top-0 z-50 flex justify-between items-center">
+        <div class="text-2xl font-black text-purple-700 tracking-tighter">PROMPT MASTER</div>
+        <div class="space-x-8 hidden md:flex font-medium text-gray-600">
+            <a href="#tool" class="hover:text-purple-600 transition">Tool</a>
+            <a href="#articles" class="hover:text-purple-600 transition">Blog & Guides</a>
+            <a href="#about" class="hover:text-purple-600 transition">How it Works</a>
+        </div>
+        <button onclick="location.href='#tool'" class="bg-purple-600 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-purple-700">Get Started</button>
+    </nav>
+
+    <header id="tool" class="bg-slate-900 text-white py-20 px-4 text-center">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-500">
+            AI Prompt Optimizer
+        </h1>
+        <p class="text-lg opacity-80 mb-10 max-w-2xl mx-auto">
+            Stop getting "average" results. Convert your simple ideas into professional-grade AI instructions for free.
+        </p>
+        
+        <div class="max-w-3xl mx-auto bg-white rounded-3xl shadow-2xl p-8 text-left text-gray-800 border-4 border-purple-500/20">
+            <label class="block text-sm font-bold text-gray-500 uppercase mb-2">Your Simple Concept</label>
+            <textarea id="inputPrompt" class="w-full p-5 border-2 border-gray-100 rounded-2xl h-40 focus:border-purple-500 outline-none transition text-lg bg-gray-50" placeholder="e.g. Write a marketing email for a new shoe brand..."></textarea>
+            
+            <button onclick="optimizePrompt()" class="w-full mt-6 bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700 text-white font-black py-5 rounded-2xl shadow-xl transform active:scale-95 transition-all text-xl">
+                OPTIMIZE PROMPT ✨
+            </button>
+            
+            <div id="resultSection" class="hidden mt-8 p-6 bg-purple-50 rounded-2xl border-2 border-purple-100 animate-pulse-once">
+                <div class="flex justify-between items-center mb-3">
+                    <p class="font-bold text-purple-900 uppercase text-xs tracking-widest">Optimized Output</p>
+                    <button onclick="copyText()" class="text-xs bg-purple-600 text-white px-3 py-1 rounded-md hover:bg-purple-700">Copy</button>
+                </div>
+                <div id="outputPrompt" class="text-gray-800 leading-relaxed font-mono text-sm overflow-auto max-h-60"></div>
+            </div>
+        </div>
+    </header>
+
+    <section id="articles" class="max-w-7xl mx-auto py-24 px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-black text-gray-900 mb-4">Mastering AI Communication</h2>
+            <p class="text-gray-500">Expert advice to stay ahead in the AI revolution.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <article class="article-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col">
+                <div class="h-40 bg-gradient-to-br from-blue-400 to-indigo-600 p-6 flex items-end">
+                    <span class="text-white font-bold text-xs bg-white/20 px-2 py-1 rounded">GUIDE</span>
+                </div>
+                <div class="p-6 flex-grow">
+                    <h3 class="font-bold text-xl mb-3 leading-tight text-gray-800">The "Persona" Secret for ChatGPT</h3>
+                    <p class="text-gray-500 text-sm mb-6">Why assigning a role like "Expert Marketer" can improve AI output by 40%.</p>
+                    <a href="#" class="mt-auto text-purple-600 font-bold text-sm inline-flex items-center hover:translate-x-1 transition">Read Article ➔</a>
+                </div>
+            </article>
+
+            <article class="article-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col">
+                <div class="h-40 bg-gradient-to-br from-pink-400 to-red-500 p-6 flex items-end">
+                    <span class="text-white font-bold text-xs bg-white/20 px-2 py-1 rounded">IMAGE GEN</span>
+                </div>
+                <div class="p-6 flex-grow">
+                    <h3 class="font-bold text-xl mb-3 leading-tight text-gray-800">Mastering Midjourney V6 Parameters</h3>
+                    <p class="text-gray-500 text-sm mb-6">Understand --ar, --stylize, and lighting keywords for breathtaking AI art.</p>
+                    <a href="#" class="mt-auto text-purple-600 font-bold text-sm inline-flex items-center hover:translate-x-1 transition">Read Article ➔</a>
+                </div>
+            </article>
+
+            <article class="article-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col">
+                <div class="h-40 bg-gradient-to-br from-emerald-400 to-teal-600 p-6 flex items-end">
+                    <span class="text-white font-bold text-xs bg-white/20 px-2 py-1 rounded">ENGINEERING</span>
+                </div>
+                <div class="p-6 flex-grow">
+                    <h3 class="font-bold text-xl mb-3 leading-tight text-gray-800">Negative Prompting Explained</h3>
+                    <p class="text-gray-500 text-sm mb-6">How to tell AI what NOT to do to save time and reduce errors in results.</p>
+                    <a href="#" class="mt-auto text-purple-600 font-bold text-sm inline-flex items-center hover:translate-x-1 transition">Read Article ➔</a>
+                </div>
+            </article>
+
+            <article class="article-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col">
+                <div class="h-40 bg-gradient-to-br from-amber-400 to-orange-500 p-6 flex items-end">
+                    <span class="text-white font-bold text-xs bg-white/20 px-2 py-1 rounded">NEWS</span>
+                </div>
+                <div class="p-6 flex-grow">
+                    <h3 class="font-bold text-xl mb-3 leading-tight text-gray-800">Prompting Jobs in 2026</h3>
+                    <p class="text-gray-500 text-sm mb-6">Is Prompt Engineering still a career? A deep dive into the evolving AI job market.</p>
+                    <a href="#" class="mt-auto text-purple-600 font-bold text-sm inline-flex items-center hover:translate-x-1 transition">Read Article ➔</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-16 px-6 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase tracking-widest">Prompt Master</h4>
+                <p class="text-sm leading-relaxed">Dedicated to making AI simple and accessible for everyone. No data collection, just pure productivity.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase tracking-widest">Quick Links</h4>
+                <ul class="text-sm space-y-2">
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                    <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase tracking-widest">Connect</h4>
+                <p class="text-sm">Follow the AI revolution. Updates every Tuesday.</p>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-gray-800 text-xs uppercase tracking-tighter">
+            &copy; 2026 PROMPT MASTER. Built for the Global Community.
+        </div>
+    </footer>
+
+    <script>
+        function optimizePrompt() {
+            const input = document.getElementById('inputPrompt').value;
+            if(!input) {
+                alert("Please enter a concept first!");
+                return;
+            }
+            
+            // Expert Prompt Framework (The Business Secret)
+            const optimized = `[ROLE]: Act as a World-Class Professional with 20 years of experience in this field.\n\n[CONTEXT]: I need a high-quality output based on this idea: "${input}"\n\n[INSTRUCTIONS]: 1. Analyze the intent. 2. Provide a creative, structured, and detailed response. 3. Use professional tone. 4. Avoid jargon and repetition.\n\n[FORMAT]: Use clear headings and bullet points where necessary.`;
+            
+            document.getElementById('outputPrompt').innerText = optimized;
+            document.getElementById('resultSection').classList.remove('hidden');
+            document.getElementById('resultSection').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function copyText() {
+            const text = document.getElementById('outputPrompt').innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                alert("Prompt copied to clipboard! Paste it into ChatGPT or Claude.");
+            });
+        }
+    </script>
+</body>
+</html>
